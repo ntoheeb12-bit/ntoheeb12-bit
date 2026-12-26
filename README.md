@@ -11,8 +11,9 @@ I run TAN Media, a digital solutions and automation business, and build THE TAN 
 - Business websites and online ordering pages for local brands
 - Client acquisition systems: lead capture, instant response, booking, and review follow-up
 
-#### Featured project
+#### Featured projects
 - [Superstar Shawarma Grill Ordering Page](https://github.com/ntoheeb12-bit/superstar-shawarma-grill-ordering-page): mobile-first ordering page for a shawarma brand in Abeokuta, full menu with prices, order builder, and WhatsApp checkout. Live at [superstar-shawarma-grill.netlify.app](https://superstar-shawarma-grill.netlify.app/)
+- [n8n Automation Workflows](https://github.com/ntoheeb12-bit/n8n-automation-workflows): AI lead qualification and lead scoring for GoHighLevel, an AI customer support agent, and an AI Telegram content manager. Importable workflow files with full explanations.
 
 #### Tools I work with
 GoHighLevel, n8n, Zapier, HTML, CSS, JavaScript, Python, Netlify, Canva, Figma
