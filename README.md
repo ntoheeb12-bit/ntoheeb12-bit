@@ -18,9 +18,9 @@ I run TAN Media, a digital solutions and automation business, and build THE TAN 
 GoHighLevel, n8n, Zapier, HTML, CSS, JavaScript, Python, Netlify, Canva, Figma
 
 #### Connect with me
-- LinkedIn: Toheeb Alade N
+- LinkedIn: [Toheeb Alade N](https://www.linkedin.com/in/toheeb-alade-n-/)
 - Instagram: [@tanmediahq](https://www.instagram.com/tanmediahq/)
 - X: [@ntoheeb12](https://x.com/ntoheeb12) and [@TANMediaHQ](https://x.com/TANMediaHQ)
-- Website: [tanmediahq.com](https://tanmediahq.com)
+- Website: [tanmediahq.netlify.app](https://tanmediahq.netlify.app/)
 
 Turn potential into purpose. Purpose into capability. Capability into opportunity. Opportunity into lasting impact.
